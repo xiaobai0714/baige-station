@@ -9,6 +9,7 @@ import {
   slideInFromRight,
   slideInFromTop,
 } from "@/lib/motion";
+import { withBasePath } from "@/lib/utils";
 
 export const HeroContent = () => {
   return (
@@ -72,7 +73,7 @@ export const HeroContent = () => {
         className="w-full h-full flex justify-center items-center"
       >
         <Image
-          src="/hero-bg.svg"
+          src={withBasePath("/hero-bg.svg")}
           alt="白鸽中栈站宇宙技术图标"
           height={650}
           width={650}

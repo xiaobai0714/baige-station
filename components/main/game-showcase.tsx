@@ -14,9 +14,10 @@ import Image from "next/image";
 import { useCallback, useEffect, useRef, useState } from "react";
 
 import { slideInFromLeft, slideInFromTop } from "@/lib/motion";
+import { withBasePath } from "@/lib/utils";
 
-const GAME_URL = "/games/graveyard-shift/index.html";
-const COVER_URL = "/games/graveyard-shift/og.jpg";
+const GAME_URL = withBasePath("/games/graveyard-shift/index.html");
+const COVER_URL = withBasePath("/games/graveyard-shift/og.jpg");
 
 const KEYBOARD_CONTROLS = [
   { key: "W A S D", action: "前后左右移动" },

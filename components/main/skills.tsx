@@ -8,6 +8,7 @@ import {
   OTHER_SKILL,
   SKILL_DATA,
 } from "@/constants";
+import { withBasePath } from "@/lib/utils";
 
 export const Skills = () => {
   return (
@@ -90,7 +91,7 @@ export const Skills = () => {
             muted
             autoPlay
           >
-            <source src="/videos/skills-bg.webm" type="video/webm" />
+            <source src={withBasePath("/videos/skills-bg.webm")} type="video/webm" />
           </video>
         </div>
       </div>

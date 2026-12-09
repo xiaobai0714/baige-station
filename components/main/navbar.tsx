@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 
 import { LINKS, NAV_LINKS, SOCIALS } from "@/constants";
+import { withBasePath } from "@/lib/utils";
 
 export const Navbar = () => {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -15,7 +16,7 @@ export const Navbar = () => {
         {/* Logo + Name */}
         <Link href="#about-me" className="flex items-center">
           <Image
-            src="/logo.png"
+            src={withBasePath("/logo.png")}
             alt="白鸽中栈站 Logo"
             width={70}
             height={70}
